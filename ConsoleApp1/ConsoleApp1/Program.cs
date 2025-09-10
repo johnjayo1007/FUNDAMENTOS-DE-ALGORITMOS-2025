@@ -38,10 +38,12 @@ namespace ConsoleApp1
             Console.Write("Ingrese numero 2: ");
             int num2 = int.Parse(Console.ReadLine());
 
+            double divi = (Double)num1 / (double)num2;
+
             Console.WriteLine("\nSuma: "+(num1+num2));
             Console.WriteLine("Resta: " + (num1 - num2));
             Console.WriteLine("Multiplicacion: " + (num1 * num2));
-            Console.WriteLine("Division: " + (num1 / num2));
+            Console.WriteLine("Division: " + divi);
             }
             static void ejer4()
             {

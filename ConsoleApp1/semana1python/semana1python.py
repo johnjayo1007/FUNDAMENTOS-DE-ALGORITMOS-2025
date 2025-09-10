@@ -1,7 +1,13 @@
 def ejer1():
-    print("\"JOHN\"")
+    nombre = input("Ingrese su nombre: ")
+    carrera = input ("Ingrese su carrera: ")
+
+    print(f"\n{nombre}, bienvenido a FA de {carrera}")
 
 def ejer2():
+    print("\"JOHN\"")
+     
+def ejer3():
     num1 = int(input("Ingrese numero 1: "))
     num2 = int(input("Ingrese numero 2: "))
 
@@ -23,10 +29,18 @@ def ejer4():
     print("Redondeado: ", redo)
     print("Al cubo ", cubo)
     print("Raiz 3: ", raiz3)
-     
 
-ejer4()
+def ejer5():
+    num = input("Ingrese un numero: ")
+
+    entero = int(num)
+    deci = float(num)
+
+    print("\nResto: ", entero%2)
+    print("Dividido 3 : ", deci/3)
+
+
 
     
-
+ejer5()
 
