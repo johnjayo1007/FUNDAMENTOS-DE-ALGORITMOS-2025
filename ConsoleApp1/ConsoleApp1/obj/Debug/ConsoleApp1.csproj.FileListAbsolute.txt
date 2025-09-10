@@ -6,3 +6,11 @@ C:\Users\UPN\Documents\jj fun. alg\smena3practica\ConsoleApp1\ConsoleApp1\obj\De
 C:\Users\UPN\Documents\jj fun. alg\smena3practica\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
 C:\Users\UPN\Documents\jj fun. alg\smena3practica\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
 C:\Users\UPN\Documents\jj fun. alg\smena3practica\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe.config
+C:\Users\PC\OneDrive\Escritorio\FAUPN\FUNDAMENTOS-DE-ALGORITMOS-2025\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\PC\OneDrive\Escritorio\FAUPN\FUNDAMENTOS-DE-ALGORITMOS-2025\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\PC\OneDrive\Escritorio\FAUPN\FUNDAMENTOS-DE-ALGORITMOS-2025\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\PC\OneDrive\Escritorio\FAUPN\FUNDAMENTOS-DE-ALGORITMOS-2025\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\PC\OneDrive\Escritorio\FAUPN\FUNDAMENTOS-DE-ALGORITMOS-2025\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe.config
+C:\Users\PC\OneDrive\Escritorio\FAUPN\FUNDAMENTOS-DE-ALGORITMOS-2025\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Escritorio\FAUPN\FUNDAMENTOS-DE-ALGORITMOS-2025\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\PC\OneDrive\Escritorio\FAUPN\FUNDAMENTOS-DE-ALGORITMOS-2025\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
